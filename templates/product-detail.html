@@ -1,0 +1,31 @@
+{%  extends 'master.html' %}
+{%  block content %}
+
+<section class="product-detail">
+  <div class="detail-wrapper">
+
+    <!-- Product Image -->
+    <div class="detail-image">
+      <img src="{{ product.image }}" alt="{{ product.title }}">
+    </div>
+
+    <!-- Product Info -->
+    <div class="detail-info">
+      <h2>{{ product.title }}</h2>
+      <p class="price">${{ product.price }}</p>
+      <p class="description">{{ product.description }}</p>
+      <input type="button"
+             value="Add To Cart"
+             class="detail-info btn-add-cart btn_add_to_cart"
+             data-id="{{ product.id }}"
+             data-title="{{ product.title }}"
+             data-image="{{ product.image }}"
+             data-price="{{ product.price }}">
+    </div>
+
+  </div>
+</section>
+
+
+
+{%  endblock %}
